@@ -1,0 +1,18 @@
+{
+  "name": "tinytable",
+  "version": "1.0.0",
+  "description": "A cozy game about managing a TTRPG session",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["game", "ttrpg", "simulation"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  }
+}
